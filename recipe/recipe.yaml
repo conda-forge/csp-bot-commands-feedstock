@@ -22,7 +22,7 @@ requirements:
     - hatchling
   run:
     - python >=${{ python_min }}
-    - chatom >=0.2.3
+    - chatom >=0.2.6
     - csp-bot >=2,<3
 
 tests:
